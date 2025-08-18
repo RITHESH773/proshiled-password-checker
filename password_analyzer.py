@@ -53,7 +53,7 @@ def export_report(pwd, score, breach, entropy, crack_time, feedback, suggestion)
 
 # Main Program
 if __name__ == "__main__":
-    pwd = input("🔑 Enter your password: ")
+    pwd = input("🔑 Enter your password king: ")
     score, feedback = check_strength(pwd)
     breached, breach_status = check_pwned(pwd)
     entropy, crack_time = estimate_crack_time(pwd)
